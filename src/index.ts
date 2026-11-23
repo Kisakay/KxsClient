@@ -19,7 +19,7 @@ import { client } from "./UTILS/vars";
 function loadKxs() {
 	if (client.name == "KxzClient") localStorage.setItem("popupHidden", String(true));
 
-	if (href === "https://kxsclient.kisakay.com/") {
+	if (href === "https://kxsclient.v.bzh/") {
 		/*
 			- Injecting Easter Egg
 		*/

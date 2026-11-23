@@ -1,5 +1,5 @@
 {
-	"base_url": "https://kxsclient.kisakay.com",
+	"base_url": "https://kxsclient.v.bzh",
 	"fileName": "KxsClient.user.js",
 	"match": [
 		"survev.io",
@@ -9,7 +9,7 @@
 		"leia-uwu.github.io/survev",
 		"survev.leia-is.gay",
 		"survivx.org",
-		"kxsclient.kisakay.com",
+		"kxsclient.v.bzh",
 		"localhost:3000",
 		"veldreth.com",
 		"eu-comp.net",
