@@ -1,6 +1,6 @@
 {
 	"name": "kxsclient",
-	"version": "3.0.0",
+	"version": "3.0.1",
 	"main": "index.js",
 	"namespace": "https://github.com/Kisakay/KxsClient",
 	"icon": "https://kxsclient.v.bzh/assets/KysClientLogo.png",
